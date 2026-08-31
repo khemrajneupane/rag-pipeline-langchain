@@ -109,7 +109,7 @@ retriever = vector_store.as_retriever(
 )
 
 # llm = ChatOpenAI(model="gpt-4o")  # re-enable if switching back to OpenAI
-llm = ChatGroq(model="llama-3.3-70b-versatile", api_key=groq_api_key)
+llm = ChatGroq(model="openai/gpt-oss-120b", api_key=groq_api_key)
 
 def format_docs(docs):
     return "\n\n".join([d.page_content for d in docs])
