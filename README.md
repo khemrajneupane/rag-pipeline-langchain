@@ -42,18 +42,19 @@ The app itself is deployed on Render and its API endpoints are consumed in the f
   ```
 
 - Create a .env file in the root folder and add your keys:
+
   ```env
-  GROQ_API_KEY=your_groq_api_key
-  GOOGLE_API_KEY=your_google_api_key
-  PINECONE_API_KEY=your_pinecone_api_key
-  PINECONE_INDEX=your_index_name
-  API_KEY_PROTECTION=your_custom_secret_key
+  GROQ_API_KEY=groq_api_key
+  GOOGLE_API_KEY=google_api_key
+  PINECONE_API_KEY=pinecone_api_key
+  PINECONE_INDEX=index_name
+  API_KEY_PROTECTION=custom_secret_key
   ```
 
-4. Start the server:
+## Start the server:
 
-   ```sh
-   uvicorn app:app --reload
-   ```
+```sh
+uvicorn app:app --reload
+```
 
-   Open http://localhost:8000/docs in your browser to test the endpoints.
+Open http://localhost:8000/docs in browser to test the endpoints.
